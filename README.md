@@ -54,7 +54,7 @@ An MCP server that gives AI assistants retrieval-augmented generation over your 
 claude mcp add docs-rag -- dnx DocsRagMcp --yes
 ```
 
-Listed in [Awesome-LLM-RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG) and in the [TensorBlock](https://github.com/TensorBlock/awesome-mcp-servers), [Sagargupta16](https://github.com/Sagargupta16/awesome-mcp-servers) and [mcpHQ](https://github.com/mcpHQ/awesome-mcp-servers) awesome MCP servers lists.
+Listed in [Awesome-LLM-RAG](https://github.com/jxzhangjhu/Awesome-LLM-RAG) and in the [TensorBlock](https://github.com/TensorBlock/awesome-mcp-servers), [Sagargupta16](https://github.com/Sagargupta16/awesome-mcp-servers) and [mcpHQ](https://github.com/mcpHQ/awesome-mcp-servers) awesome MCP servers lists, and in [awesome-mcp-list](https://github.com/MobinX/awesome-mcp-list).
 
 [NuGet](https://www.nuget.org/packages/DocsRagMcp) · [Source](https://github.com/Ahmed-Manai/docs-rag-mcp) · [How it works (article)](https://dev.to/ahmed_manai/i-built-a-local-rag-server-for-claude-and-copilot-in-c-here-is-what-i-learned-about-search-2h3) · [Good first issues](https://github.com/Ahmed-Manai/docs-rag-mcp/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
