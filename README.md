@@ -52,6 +52,7 @@ An MCP server that gives AI assistants retrieval-augmented generation over your 
 - **Measured, not assumed**: the evaluation checks whether the right page reaches the reranker (it does for all 22 questions) and whether a score cutoff can spot questions the docs don't answer (it can't) ([write-up](https://dev.to/ahmed_manai/three-things-commenters-asked-me-to-measure-in-my-local-rag-server-and-what-the-numbers-said-56ih)) (0.9.0)
 - **OpenDocument Text**: `.odt` files from LibreOffice are indexed too, the first feature built by a community contributor; three people have contributed so far (0.10.0)
 - **Aliases**: a short file that maps the words people use to the words in your documents (`middleware = filters`). On 30 real developer questions, the right page comes first for 25 instead of 21 and is in the top 20 for all 30, more than a reranker or an LLM query rewrite achieved ([write-up](https://dev.to/ahmed_manai/four-lines-of-aliases-fixed-what-neither-a-reranker-nor-an-llm-rewrite-could-1o9h)) (0.11.0)
+- **Gains checked against noise**: the evaluation reports bootstrap intervals, which showed the reranker's +2 on real questions was noise while the aliases' gain held ([write-up](https://dev.to/ahmed_manai/my-rerankers-2-was-noise-four-lines-of-aliases-werent-46lf)). Guard questions catch aliases that push down questions using the same word in another meaning, and indexing warns about aliases that can't match anything (0.12.0)
 
 ```bash
 claude mcp add docs-rag -- dnx DocsRagMcp --yes
