@@ -53,6 +53,7 @@ An MCP server that gives AI assistants retrieval-augmented generation over your 
 - **OpenDocument Text**: `.odt` files from LibreOffice are indexed too, with lists and tables kept readable as in Word files. A community contributor built both, the reader in 0.10.0 and the lists and tables in 0.13.0; three people have contributed so far
 - **Aliases**: a short file that maps the words people use to the words in your documents (`middleware = filters`). On 30 real developer questions, the right page comes first for 25 instead of 21 and is in the top 20 for all 30, more than a reranker or an LLM query rewrite achieved ([write-up](https://dev.to/ahmed_manai/four-lines-of-aliases-fixed-what-neither-a-reranker-nor-an-llm-rewrite-could-1o9h)) (0.11.0)
 - **Gains checked against noise**: the evaluation reports bootstrap intervals, which showed the reranker's +2 on real questions was noise while the aliases' gain held ([write-up](https://dev.to/ahmed_manai/my-rerankers-2-was-noise-four-lines-of-aliases-werent-46lf)). Guard questions catch aliases that push down questions using the same word in another meaning, and indexing warns about aliases that can't match anything (0.12.0)
+- **No silent gaps**: files with no text to search, such as scanned PDFs without OCR, are named when a folder is indexed instead of sitting in the index unfindable (0.14.0)
 
 ```bash
 claude mcp add docs-rag -- dnx DocsRagMcp --yes
