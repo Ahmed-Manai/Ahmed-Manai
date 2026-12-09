@@ -75,7 +75,7 @@ A browser extension (Chrome, Edge, Firefox) that highlights the companies from y
 
 ## 🙌 Want to contribute?
 
-docs-rag-mcp has had contributions from three people so far, two of them starting from a good first issue. These are open, each with the files to start from and how to test:
+Three people have contributed to docs-rag-mcp so far, each starting from a good first issue. These are open, each with the files to start from and how to test:
 
 - [Index EPUB (.epub) files (#36)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/36)
 - [Index PowerPoint (.pptx) files (#41)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/41)
