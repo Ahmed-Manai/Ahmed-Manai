@@ -73,6 +73,14 @@ A browser extension (Chrome, Edge, Firefox) that highlights the companies from y
 
 [Download the latest release](https://github.com/Ahmed-Manai/company-highlighter-browser-extension/releases/latest) · [Source](https://github.com/Ahmed-Manai/company-highlighter-browser-extension) · [Good first issues](https://github.com/Ahmed-Manai/company-highlighter-browser-extension/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22)
 
+## 🙌 Want to contribute?
+
+docs-rag-mcp has had contributions from three people so far, two of them starting from a good first issue. These are open, each with the files to start from and how to test:
+
+- [Index EPUB (.epub) files (#36)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/36)
+- [Index PowerPoint (.pptx) files (#41)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/41)
+- [Add a dry run to index_folder (#42)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/42)
+
 ## 🤝 Open-source contributions
 
 | Project | Contribution | Status |
