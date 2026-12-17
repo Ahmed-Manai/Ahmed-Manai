@@ -29,7 +29,7 @@ I build cloud-native applications end to end, from Angular front ends to .NET an
 
 | Project | What it is | Stack |
 |---------|-----------|-------|
-| [**docs-rag-mcp**](https://github.com/Ahmed-Manai/docs-rag-mcp) | An MCP server that lets Claude, GitHub Copilot and Cursor search your own Markdown, reStructuredText, AsciiDoc, text, HTML, Word, OpenDocument Text, EPUB and PDF files with RAG. Hybrid search (vectors + keywords), watched folders that stay in sync, and fully local with Ollama, or OpenAI or Azure OpenAI. Published on [NuGet](https://www.nuget.org/packages/DocsRagMcp) and in the official MCP Registry | C# · .NET 10 · MCP · SQLite |
+| [**docs-rag-mcp**](https://github.com/Ahmed-Manai/docs-rag-mcp) | An MCP server that lets Claude, GitHub Copilot and Cursor search your own Markdown, reStructuredText, AsciiDoc, text, HTML, Word, OpenDocument Text, EPUB, PowerPoint and PDF files with RAG. Hybrid search (vectors + keywords), watched folders that stay in sync, and fully local with Ollama, or OpenAI or Azure OpenAI. Published on [NuGet](https://www.nuget.org/packages/DocsRagMcp) and in the official MCP Registry | C# · .NET 10 · MCP · SQLite |
 | [**llm-articles**](https://github.com/Ahmed-Manai/llm-articles) | A practical guide to embeddings, cosine similarity, dense vector search and RAG, with runnable notebooks | Python · OpenAI |
 | [**Azure OpenAI v1 endpoints for Quarkus LangChain4j**](https://github.com/quarkiverse/quarkus-langchain4j/pull/3100) | Adds support for the new Azure OpenAI `v1` API to the chat and embedding models. Merged | Java · Quarkus · LangChain4j |
 | [**E-Learn-Transformers**](https://github.com/Ahmed-Manai/E-Learn-Transformers) | An Angular app that sends prompts to a GPT model and shows the generated text | Angular · TypeScript · OpenAI |
@@ -50,7 +50,7 @@ An MCP server that gives AI assistants retrieval-augmented generation over your 
 - **MCP resources**: indexed files are exposed as MCP resources, so the assistant can open the whole file behind an answer (0.7.0)
 - **Reranking**: an optional cross-encoder reorders the best passages; on the SDK docs test set the right page comes first for 18 of 22 questions instead of 12 ([write-up](https://dev.to/ahmed_manai/i-added-a-reranker-to-my-local-rag-server-the-right-page-now-comes-first-for-18-of-22-questions-6g2)) (0.8.0)
 - **Measured, not assumed**: the evaluation checks whether the right page reaches the reranker (it does for all 22 questions) and whether a score cutoff can spot questions the docs don't answer (it can't) ([write-up](https://dev.to/ahmed_manai/three-things-commenters-asked-me-to-measure-in-my-local-rag-server-and-what-the-numbers-said-56ih)) (0.9.0)
-- **Formats built by contributors**: OpenDocument Text (`.odt`, 0.10.0, with lists and tables kept readable in 0.13.0) and EPUB books (0.15.0) came from one community contributor, and reStructuredText and AsciiDoc headings (0.15.0) from another; three people have contributed so far
+- **Formats built by contributors**: OpenDocument Text (`.odt`, 0.10.0, with lists and tables kept readable in 0.13.0) and EPUB books (0.15.0) came from one community contributor, reStructuredText and AsciiDoc headings (0.15.0) from another, and PowerPoint slides (0.16.0) from a third; four people have contributed so far
 - **Aliases**: a short file that maps the words people use to the words in your documents (`middleware = filters`). On 30 real developer questions, the right page comes first for 25 instead of 21 and is in the top 20 for all 30, more than a reranker or an LLM query rewrite achieved ([write-up](https://dev.to/ahmed_manai/four-lines-of-aliases-fixed-what-neither-a-reranker-nor-an-llm-rewrite-could-1o9h)) (0.11.0)
 - **Gains checked against noise**: the evaluation reports bootstrap intervals, which showed the reranker's +2 on real questions was noise while the aliases' gain held ([write-up](https://dev.to/ahmed_manai/my-rerankers-2-was-noise-four-lines-of-aliases-werent-46lf)). Guard questions catch aliases that push down questions using the same word in another meaning, and indexing warns about aliases that can't match anything (0.12.0)
 - **No silent gaps**: files with no text to search, such as scanned PDFs without OCR, are named when a folder is indexed instead of sitting in the index unfindable (0.14.0)
@@ -75,9 +75,9 @@ A browser extension (Chrome, Edge, Firefox) that highlights the companies from y
 
 ## 🙌 Want to contribute?
 
-Three people have contributed to docs-rag-mcp so far, each starting from a good first issue. These are open, each with the files to start from and how to test:
+Four people have contributed to docs-rag-mcp so far, each starting from a good first issue. These are open, each with the files to start from and how to test:
 
-- [Index Jupyter notebooks (.ipynb) (#49)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/49)
+- [Read the text in PowerPoint tables (#52)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/52)
 - [Index Org mode (.org) files (#48)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/48)
 - [Add a dry run to index_folder (#42)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/42)
 
