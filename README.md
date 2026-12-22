@@ -76,12 +76,11 @@ A browser extension (Chrome, Edge, Firefox) that highlights the companies from y
 
 ## 🙌 Want to contribute?
 
-Six people have contributed to docs-rag-mcp so far, each starting from a good first issue. These are open, each with the files to start from and how to test:
+Six people have contributed to docs-rag-mcp so far, each starting from a good first issue. This one is open, with the files to start from and how to test:
 
-- [Read OpenDocument Presentation (.odp) files (#75)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/75)
-- [Read LaTeX (.tex) files by section (#80)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/80)
-- [Read Excel (.xlsx) workbooks, one part per sheet (#81)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/81)
-- [Add a dry run to index_folder (#42)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/42)
+- [Read OpenDocument Spreadsheet (.ods) files, one part per sheet (#87)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/87)
+
+New ones are added as they get picked up. See [all good first issues](https://github.com/Ahmed-Manai/docs-rag-mcp/issues?q=is%3Aissue+label%3A%22good+first+issue%22).
 
 ## 🤝 Open-source contributions
 
