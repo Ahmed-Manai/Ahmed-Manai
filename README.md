@@ -78,9 +78,8 @@ A browser extension (Chrome, Edge, Firefox) that highlights the companies from y
 
 Four people have contributed to docs-rag-mcp so far, each starting from a good first issue. These are open, each with the files to start from and how to test:
 
-- [Filter list_sources by folder (#66)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/66)
-- [Name EPUB chapters from the table of contents (#67)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/67)
-- [Read Rich Text Format (.rtf) files (#68)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/68)
+- [Read OpenDocument Presentation (.odp) files (#75)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/75)
+- [Name EPUB chapters from the EPUB 2 table of contents (#76)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/76)
 - [Add a dry run to index_folder (#42)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/42)
 
 ## 🤝 Open-source contributions
