@@ -79,7 +79,7 @@ A browser extension (Chrome, Edge, Firefox) that highlights the companies from y
 Eight people have contributed to docs-rag-mcp so far, each starting from a good first issue. These are open, with the files to start from and how to test:
 
 - [Read OpenDocument Spreadsheet (.ods) files, one part per sheet (#87)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/87)
-- [Read YouTube's automatic captions without repeated lines (#99)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/99)
+- [Leave MDX imports and component tags out of .mdx files (#101)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/101)
 
 New ones are added as they get picked up. See [all good first issues](https://github.com/Ahmed-Manai/docs-rag-mcp/issues?q=is%3Aissue+label%3A%22good+first+issue%22).
 
