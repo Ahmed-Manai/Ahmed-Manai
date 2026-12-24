@@ -50,7 +50,7 @@ An MCP server that gives AI assistants retrieval-augmented generation over your 
 - **MCP resources**: indexed files are exposed as MCP resources, so the assistant can open the whole file behind an answer (0.7.0)
 - **Reranking**: an optional cross-encoder reorders the best passages; on the SDK docs test set the right page comes first for 18 of 22 questions instead of 12 ([write-up](https://dev.to/ahmed_manai/i-added-a-reranker-to-my-local-rag-server-the-right-page-now-comes-first-for-18-of-22-questions-6g2)) (0.8.0)
 - **Measured, not assumed**: the evaluation checks whether the right page reaches the reranker (it does for all 22 questions) and whether a score cutoff can spot questions the docs don't answer (it can't) ([write-up](https://dev.to/ahmed_manai/three-things-commenters-asked-me-to-measure-in-my-local-rag-server-and-what-the-numbers-said-56ih)) (0.9.0)
-- **Formats built by contributors**: OpenDocument Text (`.odt`, 0.10.0, with lists and tables kept readable in 0.13.0), EPUB books (0.15.0), Jupyter notebooks (0.17.0), and Org mode notes and PowerPoint tables and speaker notes (0.19.0) came from one community contributor, reStructuredText and AsciiDoc headings (0.15.0) from another, PowerPoint slides (0.16.0) from a third, and `list_sources` by folder and EPUB chapter names from the table of contents (0.20.0) from two more; six people have contributed so far
+- **Formats built by contributors**: OpenDocument Text (`.odt`, 0.10.0, with lists and tables kept readable in 0.13.0), EPUB books (0.15.0), Jupyter notebooks (0.17.0), and Org mode notes and PowerPoint tables and speaker notes (0.19.0) came from one community contributor, reStructuredText and AsciiDoc headings (0.15.0) from another, PowerPoint slides (0.16.0) from a third, and `list_sources` by folder and EPUB chapter names from the table of contents (0.20.0) from two more, and CSV and TSV tables and WebVTT and SubRip transcripts (0.23.0) from two new contributors; eight people have contributed so far
 - **Aliases**: a short file that maps the words people use to the words in your documents (`middleware = filters`). On 30 real developer questions, the right page comes first for 25 instead of 21 and is in the top 20 for all 30, more than a reranker or an LLM query rewrite achieved ([write-up](https://dev.to/ahmed_manai/four-lines-of-aliases-fixed-what-neither-a-reranker-nor-an-llm-rewrite-could-1o9h)) (0.11.0)
 - **Gains checked against noise**: the evaluation reports bootstrap intervals, which showed the reranker's +2 on real questions was noise while the aliases' gain held ([write-up](https://dev.to/ahmed_manai/my-rerankers-2-was-noise-four-lines-of-aliases-werent-46lf)). Guard questions catch aliases that push down questions using the same word in another meaning, and indexing warns about aliases that can't match anything (0.12.0)
 - **Measured before optimizing**: a benchmark showed two thirds of search time was reading embeddings back from SQLite, so instead of adding a vector index, the vectors now stay in memory: about 35 ms per search on 100,000 passages instead of 245 ms, with the same exact results (0.18.0, [measurements](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/56))
@@ -76,11 +76,10 @@ A browser extension (Chrome, Edge, Firefox) that highlights the companies from y
 
 ## 🙌 Want to contribute?
 
-Six people have contributed to docs-rag-mcp so far, each starting from a good first issue. These are open, with the files to start from and how to test:
+Eight people have contributed to docs-rag-mcp so far, each starting from a good first issue. These are open, with the files to start from and how to test:
 
 - [Read OpenDocument Spreadsheet (.ods) files, one part per sheet (#87)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/87)
-- [Read CSV and TSV files, one row per line (#91)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/91)
-- [Read meeting transcripts and subtitles (.vtt, .srt) (#92)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/92)
+- [Read YouTube's automatic captions without repeated lines (#99)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/99)
 
 New ones are added as they get picked up. See [all good first issues](https://github.com/Ahmed-Manai/docs-rag-mcp/issues?q=is%3Aissue+label%3A%22good+first+issue%22).
 
