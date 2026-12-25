@@ -79,6 +79,7 @@ A browser extension (Chrome, Edge, Firefox) that highlights the companies from y
 Nine people have contributed to docs-rag-mcp so far, each starting from a good first issue. These are open, with the files to start from and how to test:
 
 - [Split RTF files at their headings (#111)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/111)
+- [Leave LaTeX citations, labels and layout commands out of passages (#112)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/112)
 
 New ones are added as they get picked up. See [all good first issues](https://github.com/Ahmed-Manai/docs-rag-mcp/issues?q=is%3Aissue+label%3A%22good+first+issue%22).
 
