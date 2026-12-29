@@ -82,7 +82,9 @@ Eleven people have contributed to docs-rag-mcp so far, each starting from a good
 
 - [Split RTF files at their headings (#111)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/111)
 - [Read SmartArt and chart text in PowerPoint files (#115)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/115)
-- [Don't end a chunk with the heading of the next section (#146)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/146)
+- [Keep the line breaks in PowerPoint text (#149)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/149)
+- [Read footnotes and endnotes in Word files (#150)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/150)
+- [Name the files that are skipped because they're larger than 25 MB (#151)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/151)
 
 New ones are added as they get picked up. See [all good first issues](https://github.com/Ahmed-Manai/docs-rag-mcp/issues?q=is%3Aissue+label%3A%22good+first+issue%22).
 
