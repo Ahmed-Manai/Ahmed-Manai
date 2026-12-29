@@ -85,6 +85,7 @@ Eleven people have contributed to docs-rag-mcp so far, each starting from a good
 - [Keep the line breaks in PowerPoint text (#149)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/149)
 - [Read footnotes and endnotes in Word files (#150)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/150)
 - [Recognise Markdown headings underlined with === or --- (#152)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/152)
+- [Name the files over the size limit in the folder watcher's log (#159)](https://github.com/Ahmed-Manai/docs-rag-mcp/issues/159)
 
 New ones are added as they get picked up. See [all good first issues](https://github.com/Ahmed-Manai/docs-rag-mcp/issues?q=is%3Aissue+label%3A%22good+first+issue%22).
 
